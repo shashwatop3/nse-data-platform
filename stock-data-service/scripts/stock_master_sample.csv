@@ -1,0 +1,6 @@
+isin,symbol,company_name,industry,sector,listing_date,is_fno,is_active
+INE144J01027,20MICRONS,20 Microns Limited,Industrial Minerals,NA,2008-10-06,False,True
+INE466L01038,360ONE,360 ONE WAM LIMITED,Stockbroking & Allied,NIFTY LARGEMIDCAP 250,2019-09-19,True,True
+INF579M01BB5,GOLD360,360 ONE Mutual Fund - 360 ONE Gold ETF,Mutual Fund Scheme,NA,2025-03-17,False,True
+INE748C01038,3IINFOLTD,3i Infotech Limited,Computers - Software & Consulting,NA,2021-10-22,False,True
+INE470A01017,3MINDIA,3M India Limited,Diversified,NIFTY LARGEMIDCAP 250,2004-08-13,False,True
