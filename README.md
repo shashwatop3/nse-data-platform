@@ -7,6 +7,12 @@ Two independently useful pieces:
 - **[`stock-data-service/`](stock-data-service)** — Spring Boot REST API + ingestion pipeline. Pulls NSE Bhav Copy (daily OHLCV) and Screener.in fundamentals into a normalized PostgreSQL/TimescaleDB schema.
 - **[`nse-mcp/`](nse-mcp)** — FastMCP server exposing that data as tools Claude can call: price history, quarterly results, fundamental screening, peer comparison. See its [README](nse-mcp/README.md) for the tool catalog and example prompts.
 
+## Docs
+
+- [`docs/PROJECT_EXPLAINER.md`](docs/PROJECT_EXPLAINER.md) — how the pieces fit together, domain vocabulary, the two ingestion paths, schema history
+- [`docs/SPRING_BOOT_EXPLAINER.md`](docs/SPRING_BOOT_EXPLAINER.md) — Spring Boot concepts, taught through this codebase's actual annotations
+- [`docs/SPRING_BOOT_CHEATSHEET.md`](docs/SPRING_BOOT_CHEATSHEET.md) — quick-reference tables for annotations, properties, and patterns used here
+
 ## Architecture
 
 ```
